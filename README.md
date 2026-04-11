@@ -3,9 +3,7 @@
 This repository contains the open source version of my porfolio website.
 Do check it out!
 
-## Instructions 🛠️
-
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+This portfolio showcases my work as a Cloud & DevOps Associate Engineer, featuring interactive 3D elements and smooth scrolling animations powered by GSAP and ThreeJS.
 
 **Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
 
